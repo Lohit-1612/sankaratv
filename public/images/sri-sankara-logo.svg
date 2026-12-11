@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none" role="img" aria-label="Sri Sankara TV">
+  <defs>
+    <linearGradient id="ssGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c59d48" />
+      <stop offset="50%" stop-color="#e6cd91" />
+      <stop offset="100%" stop-color="#967028" />
+    </linearGradient>
+    <linearGradient id="ssMaroon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#942428" />
+      <stop offset="100%" stop-color="#6e1218" />
+    </linearGradient>
+  </defs>
+  <circle cx="28" cy="28" r="22" fill="url(#ssMaroon)" stroke="url(#ssGold)" stroke-width="2" />
+  <circle cx="28" cy="28" r="16" stroke="#e6cd91" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="2 2" />
+  <path d="M28 13C30.5 18 33 21 37 22C33 24 31 27 28 32C25 27 23 24 19 22C23 21 25.5 18 28 13Z" fill="url(#ssGold)" />
+  <path d="M20 34C22.5 31.5 25 31 28 33.5C31 31 33.5 31.5 36 34C33 37.5 30.5 39 28 39C25.5 39 23 37.5 20 34Z" fill="#f6b666" fill-opacity="0.9" />
+  <text x="58" y="25" font-family="Poppins, system-ui, sans-serif" font-size="14" font-weight="700" fill="#6e1218" letter-spacing="0.2">SRI SANKARA</text>
+  <rect x="58" y="31" width="32" height="15" rx="4" fill="#6e1218" />
+  <text x="74" y="42" text-anchor="middle" font-family="Poppins, system-ui, sans-serif" font-size="10" font-weight="700" fill="#e6cd91" letter-spacing="0.8">TV</text>
+  <text x="96" y="42" font-family="Poppins, system-ui, sans-serif" font-size="10" font-weight="600" fill="#967028" letter-spacing="0.6">PUBLICATIONS</text>
+</svg>

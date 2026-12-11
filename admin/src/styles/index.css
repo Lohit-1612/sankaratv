@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #6e1218;
+  --color-maroon-deep: #34070b;
+  --color-maroon-light: #942428;
+  --color-maroon-shadow: #1f0406;
+  --color-gold: #c59d48;
+  --color-gold-soft: #e6cd91;
+  --color-gold-dark: #967028;
+  --color-saffron: #e0741e;
+  --color-ivory: #fcf7ee;
+  --color-cream: #f4e8d0;
+  --color-ink: #2a1610;
+  --color-ink-soft: #695042;
+  --font-sans: "Poppins", "Noto Sans Tamil", system-ui, sans-serif;
+}
+
+html {
+  font-family: "Poppins", "Noto Sans Tamil", system-ui, sans-serif;
+}
+
+.ss-silk {
+  background-color: #34070b;
+  background-image:
+    radial-gradient(circle at 75% 20%, rgba(148, 36, 40, 0.55), transparent 58%),
+    radial-gradient(circle at 10% 90%, rgba(224, 116, 30, 0.18), transparent 52%);
+}
